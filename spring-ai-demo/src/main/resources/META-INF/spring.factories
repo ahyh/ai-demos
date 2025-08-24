@@ -1,0 +1,3 @@
+org.springframework.boot.BootstrapRegistryInitializer=com.yanhuan.ai.extend.DemoBootstrapRegistryInitializer
+
+org.springframework.context.ApplicationContextInitializer=com.yanhuan.ai.extend.DemoApplicationContextInitializer
